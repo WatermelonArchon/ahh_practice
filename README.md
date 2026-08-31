@@ -168,12 +168,31 @@
 
 ### 4.1 Алгоритмы
 
+![Bubble Sort](img/bubble_sort.png)
 
+![Selection Sort](img/selection_sort.png)
+
+![Insertion Sort](img/insertion_sort.png)
+
+![Bucket Sort](img/bucket_sort.png)
+
+![Counting Sort](img/counting_sort.png)
+
+![Builtin Sort](img/builtin_sort.png)
+
+![Heap Sort](img/heap_sort.png)
+
+![Merge Sort](img/merge_sort.png)
+
+![Quick Sort](img/quick_sort.png)
+
+![Radix Sort](img/radix_sort.png)
 
 
 ### 4.2 Сравнение всех алгоритмов
 
 ![Все алгоритмы](img/time_linear.png)
+
 ![Логарифмическая шкала](img/time_log.png)
 
 Сводный лог-лог график на случайных данных наглядно показывает три "полосы": квадратичные алгоритмы (самый крутой наклон, быстро уходят наверх), O(n log n) и O(n) алгоритмы (близкие друг к другу, более пологий наклон) и встроенный `list.sort()` — стабильно на порядок-два быстрее любой ручной реализации на всех N.
